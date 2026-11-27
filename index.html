@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form id="myForm">
+
+        <label>Username:</label>
+        <input type="text" id="username" required>
+
+        <label>Password:</label>
+        <input type="password" id="password" required>
+
+        <p id="loginMsg"></p>
+
+        <label>Student Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Age:</label>
+        <input type="number" id="age" required>
+
+        <label>Phone:</label>
+        <input type="tel" id="phone" required>
+
+        <label>DOB:</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+        <select required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Others</option>
+        </select>
+
+        <label>Department:</label>
+        <select required>
+            <option value="">Select Department</option>
+            <option>IT</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>Mechanical</option>
+        </select>
+
+        <label>Event:</label>
+        <select required>
+            <option value="">Select Event</option>
+            <option>Paper Presentation</option>
+            <option>Quiz</option>
+            <option>Coding</option>
+            <option>Debugging</option>
+        </select>
+
+        <label>Address:</label>
+        <textarea required></textarea>
+
+        <button type="submit">Submit</button>
+
+        <h3 id="result"></h3>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
